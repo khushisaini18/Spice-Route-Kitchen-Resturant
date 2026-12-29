@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Spice Route Kitchen</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="images/favicon.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&family=Yatra+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-black dark:bg-black dark:text-white">
+    <header class="site-head sticky top-0 z-50">
+        <nav class="flex justify-between items-center gap-3 p-3 md:px-8">
+            <a href="index.html" class="flex items-center gap-5 text-xl md:text-2xl text-orange-500"
+                style="font-family:'Yatra One',serif"><img src="images/main-logo-2.png" alt=""
+                    class="w-50 h-10 rounded-full object-cover"></a>
+            <div class="flex items-center gap-6">
+                <div class="hidden lg:flex gap-6"><a href="index.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Home</a><a href="about.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500" aria-current="page">About</a><a
+                        href="menu.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Menu</a><a
+                        href="gallery.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Gallery</a><a
+                        href="review.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Review</a><a
+                        href="contact.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Contact</a>
+                </div>
+                <button id="menuBtn" type="button" class="text-2xl p-2 lg:hidden" aria-label="Open sidebar" aria-expanded="false"
+                    aria-controls="drawer"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </nav>
+    </header>
+    <div class="shade" data-close></div>
+    <aside id="drawer" class="drawer" aria-label="Sidebar"><button type="button" data-close
+            class="block ml-auto text-2xl p-2" aria-label="Close sidebar"><i class="fa-solid fa-xmark"></i></button>
+        <nav><a href="index.html" class=""><i class="fa-solid fa-house w-6" aria-hidden="true"></i>Home</a><a
+                href="about.html" class="" aria-current="page"><i class="fa-solid fa-circle-info w-6"
+                    aria-hidden="true"></i>About</a><a href="menu.html" class=""><i class="fa-solid fa-utensils w-6"
+                    aria-hidden="true"></i>Menu</a><a href="gallery.html" class=""><i class="fa-solid fa-images w-6"
+                    aria-hidden="true"></i>Gallery</a><a href="review.html" class=""><i class="fa-solid fa-star w-6"
+                    aria-hidden="true"></i>Review</a><a href="contact.html" class=""><i class="fa-solid fa-phone w-6"
+                    aria-hidden="true"></i>Contact</a></nav>
+    </aside>
+
+
+    <!-- About Page -->
+    <section style="--img:url(images/dishes1.jpg)"
+        class="photo-hero relative overflow-hidden px-6 py-24 md:py-32 text-center">
+
+        <p class="text-orange-500 tracking-[5px] uppercase mb-5 font-semibold">
+            Welcome To Our Restaurant
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 text-orange-500">
+            ABOUT <span class="text-orange-500">US</span>
+        </h1>
+
+        <p class="text-gray-400 max-w-2xl mx-auto text-lg leading-8">
+            Experience the perfect blend of authentic flavours,
+            traditional recipes and unforgettable dining moments.
+        </p>
+
+        <div class="mt-8">
+            <a href="#story" class="bg-orange-500 text-black px-8 py-4 font-bold hover:bg-white transition rounded-xl">
+                Discover Our Story
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- Our Story -->
+    <section id="story" class="px-6 md:px-20 py-24">
+
+        <div class="grid md:grid-cols-2 gap-14 items-center">
+
+            <div class="relative">
+                <img loading="lazy" src="images/Our Story-1.png"
+                    alt="Delicious restaurant food" class="w-full h-full object-cover rounded-xl">
+
+                <div class="absolute -bottom-5 -right-4 bg-orange-500 text-black p-6 rounded-lg">
+                    <h2 class="text-3xl font-extrabold">100%</h2>
+                    <p class="font-semibold">Fresh Ingredients</p>
+                </div>
+            </div>
+
+            <div class="mt-8 md:mt-0">
+
+                <p class="text-orange-500 uppercase tracking-widest font-bold mb-4">
+                    Our Story
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-7 text-orange-500">
+                    Passion For Food,
+                    <span class="text-orange-500">Love For Taste.</span>
+                </h2>
+
+                <p class="text-gray-400 leading-8 mb-5">
+                    Welcome to Spice Route Kitchen, where every dish
+                    tells a story of taste, tradition and passion.
+                    We believe great food brings people together.
+                </p>
+
+                <p class="text-gray-400 leading-8 mb-8">
+                    Our talented chefs prepare delicious meals using
+                    fresh ingredients, authentic spices and traditional
+                    cooking techniques to give you an amazing experience.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Our Mission -->
+    <section class="bg-zinc-950 px-6 md:px-20 py-24">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <div>
+                <p class="text-orange-500 tracking-widest uppercase font-bold mb-4">
+                    Our Mission
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-7 text-orange-500">
+                    Making Every Meal
+                    <span class="text-orange-500">Memorable.</span>
+                </h2>
+
+                <p class="text-gray-400 leading-8 mb-6">
+                    Our mission is to serve delicious food with
+                    exceptional quality and warm hospitality.
+                    We want every guest to feel special whenever
+                    they visit Spice Route Kitchen.
+                </p>
+
+                <ul class="space-y-4 text-gray-300">
+                    <li class="flex gap-3">
+                        <span class="text-orange-500">✦</span>
+                        Fresh and quality ingredients
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-orange-500">✦</span>
+                        Authentic flavours and recipes
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-orange-500">✦</span>
+                        Friendly service and hospitality
+                    </li>
+                </ul>
+
+            </div>
+
+            <div>
+                <img loading="lazy" src="images/Our Story-2.png"
+                    alt="Restaurant interior" class="w-full h-full object-cover rounded-xl">
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <footer class="px-4 py-8 md:px-12 text-sm bg-black">
+
+
+        <div class="grid grid-cols-1 md:grid-cols-3 justify-between lg:grid-cols-3 gap-6">
+            <div>
+                <img src="images/logo-3.png" alt="Spice Route Kitchen" class="w-52 rounded-xl">
+                <p class="mt-2">Cooked with love, Served with pride.</p>
+                <div class="flex gap-4 mt-4 text-xl">
+                    <a href="https://instagram.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://youtube.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="https://facebook.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <nav class="grid grid-cols-2 gap-1 md:hidden" aria-label="Footer"><a href="index.html"
+                    class="hover:text-orange-500">Home</a><a href="about.html" class="hover:text-orange-500"
+                    aria-current="page">About</a><a href="menu.html" class="hover:text-orange-500">Menu</a><a
+                    href="gallery.html" class="hover:text-orange-500">Gallery</a><a href="review.html"
+                    class="hover:text-orange-500">Review</a><a href="contact.html"
+                    class="hover:text-orange-500">Contact</a></nav>
+
+            <div>
+                <p class="font-bold text-amber-600 text-xl mb-2">Contact Info</p>
+                <p><i class="fa-solid fa-location-dot text-red-500 mb-2" aria-hidden="true"></i> 14, Bapu Bazaar Road,
+                    C-Scheme,Jaipur,Rajasthan-302001
+                </p>
+                <p><i class="fa-solid fa-phone text-red-500 mb-2" aria-hidden="true"></i> +91 9829011234</p>
+                <p><i class="fa-solid fa-envelope text-red-500 mb-2" aria-hidden="true"></i> hello@spiceroutekitchen.in
+                </p>
+            </div>
+
+
+            <div>
+                <p class="font-bold text-xl text-amber-600">Working Hours</p>
+                <p><i class="fa-regular fa-clock text-amber-500" aria-hidden="true"></i> Tue - Sun: 12 pm - 10.30
+                    PM (Closed Mondays)</p>
+            </div>
+
+            <div
+                class="col-span-full border-t border-gray-700 mt-8 pt-6 flex flex-col md:flex-row justify-between gap-2">
+                <p>© 2026 Spice Route Kitchen. All Rights Reserved.</p>
+                <p>Privacy Policy | Terms & Conditions</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

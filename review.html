@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review | Spice Route Kitchen</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="images/favicon.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&family=Yatra+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-black dark:bg-black dark:text-white">
+    <header class="site-head sticky top-0 z-50">
+        <nav class="flex justify-between items-center gap-3 p-3 md:px-8">
+            <a href="index.html" class="flex items-center gap-5 text-xl md:text-2xl text-orange-500"
+                style="font-family:'Yatra One',serif"><img src="images/main-logo-2.png" alt=""
+                    class="w-50 h-10 rounded-full object-cover"></a>
+            <div class="flex items-center gap-6">
+                <div class="hidden lg:flex gap-6"><a href="index.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Home</a><a href="about.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">About</a><a href="menu.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Menu</a><a href="gallery.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Gallery</a><a href="review.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500" aria-current="page">Review</a><a
+                        href="contact.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Contact</a>
+                </div>
+                <button id="menuBtn" type="button" class="text-2xl p-2 lg:hidden" aria-label="Open sidebar" aria-expanded="false"
+                    aria-controls="drawer"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </nav>
+    </header>
+    <div class="shade" data-close></div>
+    <aside id="drawer" class="drawer" aria-label="Sidebar"><button type="button" data-close
+            class="block ml-auto text-2xl p-2" aria-label="Close sidebar"><i class="fa-solid fa-xmark"></i></button>
+        <nav><a href="index.html" class=""><i class="fa-solid fa-house w-6" aria-hidden="true"></i>Home</a><a
+                href="about.html" class=""><i class="fa-solid fa-circle-info w-6" aria-hidden="true"></i>About</a><a
+                href="menu.html" class=""><i class="fa-solid fa-utensils w-6" aria-hidden="true"></i>Menu</a><a
+                href="gallery.html" class=""><i class="fa-solid fa-images w-6" aria-hidden="true"></i>Gallery</a><a
+                href="review.html" class="" aria-current="page"><i class="fa-solid fa-star w-6"
+                    aria-hidden="true"></i>Review</a><a href="contact.html" class=""><i class="fa-solid fa-phone w-6"
+                    aria-hidden="true"></i>Contact</a></nav>
+    </aside>
+
+    <!-- reviews section -->
+
+    <!-- Review -->
+    <section style="--img:url(images/dishes9.jpg)"
+        class="photo-hero relative overflow-hidden py-24 px-6 text-center bg-neutral-900">
+        <p class="text-orange-500 uppercase tracking-[5px] text-sm mb-4">
+            What Our Guests Say
+        </p>
+
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 text-orange-500">
+            Customer <span class="text-orange-500">Reviews</span>
+        </h1>
+
+        <p class="text-gray-400 max-w-2xl mx-auto leading-7">
+            Every dish tells a story, and every guest makes it special.
+            Read what our customers say about their experience with us.
+        </p>
+    </section>
+
+    <!-- Rating Overview -->
+    <section class="px-6 md:px-16 py-16">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+
+            <div class="bg-neutral-900 border border-orange-500/30 p-8 rounded-2xl text-center">
+                <h2 class="text-6xl font-bold text-orange-500">4.9</h2>
+                <p class="text-yellow-400 text-2xl mt-3">★★★★★</p>
+                <p class="text-gray-400 mt-2">Overall Rating</p>
+            </div>
+
+            <div class="bg-neutral-900 border border-orange-500/30 p-8 rounded-2xl text-center">
+                <h2 class="text-6xl font-bold text-orange-500">1.2K+</h2>
+                <p class="text-gray-400 mt-5">Happy Customers</p>
+                <p class="text-sm text-gray-500 mt-2">Food lovers who visited us</p>
+            </div>
+
+            <div class="bg-neutral-900 border border-orange-500/30 p-8 rounded-2xl text-center">
+                <h2 class="text-6xl font-bold text-orange-500">98%</h2>
+                <p class="text-gray-400 mt-5">Positive Feedback</p>
+                <p class="text-sm text-gray-500 mt-2">Customer satisfaction</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="px-6 md:px-16 pb-20">
+
+        <div class="text-center mb-14">
+            <p class="text-orange-500 uppercase tracking-widest text-sm mb-3">
+                Testimonials
+            </p>
+            <h2 class="text-4xl font-bold text-orange-500">
+                Words From Our <span class="text-orange-500">Guests</span>
+            </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Review 1 -->
+            <div
+                class="bg-neutral-900 p-8 rounded-2xl border border-neutral-800 hover:border-orange-500 transition duration-300">
+                <div class="flex justify-between items-center mb-5">
+                    <div class="flex items-center gap-4">
+                        <img src="images/men-1.jpg"
+                            class="w-14 h-14 rounded-full object-cover" alt="Customer profile">
+                        <div>
+                            <h3 class="font-bold text-white">Aarav Sharma</h3>
+                            <p class="text-gray-500 text-sm">Food Lover</p>
+                        </div>
+                    </div>
+                    <span class="text-yellow-400 text-xl">★★★★★</span>
+                </div>
+                <p class="text-gray-400 leading-7">
+                    "Amazing food and beautiful ambience! The flavors were
+                    incredible, and the service was excellent. Definitely
+                    coming back again."
+                </p>
+                <p class="text-orange-500 text-sm mt-6">Verified Guest</p>
+            </div>
+
+            <!-- Review 2 -->
+            <div
+                class="bg-neutral-900 p-8 rounded-2xl border border-neutral-800 hover:border-orange-500 transition duration-300">
+                <div class="flex justify-between items-center mb-5">
+                    <div class="flex items-center gap-4">
+                        <img src="images/women-1.jpg"
+                            class="w-14 h-14 rounded-full object-cover" alt="Customer profile">
+                        <div>
+                            <h3 class="font-bold text-white">Priya Mehta</h3>
+                            <p class="text-gray-500 text-sm">Regular Customer</p>
+                        </div>
+                    </div>
+                    <span class="text-yellow-400 text-xl">★★★★★</span>
+                </div>
+                <p class="text-gray-400 leading-7">
+                    "A wonderful dining experience! The food was fresh,
+                    delicious and beautifully presented. Loved every
+                    single bite."
+                </p>
+                <p class="text-orange-500 text-sm mt-6">Verified Guest</p>
+            </div>
+
+            <!-- Review 3 -->
+            <div
+                class="bg-neutral-900 p-8 rounded-2xl border border-neutral-800 hover:border-orange-500 transition duration-300">
+                <div class="flex items-center justify-between mb-5">
+                    <div class="flex items-center gap-4">
+                        <img src="images/men-2.jpg"
+                            class="w-14 h-14 rounded-full object-cover" alt="Customer profile">
+                        <div>
+                            <h3 class="font-bold text-white">Rohan Verma</h3>
+                            <p class="text-gray-500 text-sm">Food Blogger</p>
+                        </div>
+                    </div>
+                    <span class="text-yellow-400 text-xl">★★★★★</span>
+                </div>
+                <p class="text-gray-400 leading-7">
+                    "The atmosphere is fantastic and the staff is very
+                    welcoming. Their signature dishes are a must-try!"
+                </p>
+                <p class="text-orange-500 text-sm mt-6">Verified Guest</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Write Review Form -->
+    <section class="bg-neutral-900 py-20 px-6 md:px-16">
+
+        <div class="max-w-3xl mx-auto">
+
+            <div class="text-center mb-12">
+                <p class="text-orange-500 uppercase tracking-widest text-sm mb-3">
+                    Share Your Experience
+                </p>
+                <h2 class="text-4xl font-bold text-orange-500">
+                    Write a <span class="text-orange-500">Review</span>
+                </h2>
+                <p class="text-gray-400 mt-4">
+                    We would love to hear about your dining experience.
+                </p>
+            </div>
+
+            <form class="bg-black border border-orange-500/30 p-8 md:p-10 rounded-2xl space-y-6">
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 text-sm text-white">Your Name</label>
+                        <input type="text" placeholder="Enter your name"
+                            class="w-full bg-neutral-900 border border-neutral-700 rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+                    </div>
+
+                    <div>
+                        <label class="block mb-2 text-sm text-white">Email Address</label>
+                        <input type="email" placeholder="Enter your email"
+                            class="w-full bg-neutral-900 border border-neutral-700 rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block mb-3 text-sm text-white">Your Rating</label>
+                    <div class="flex gap-3 text-3xl text-yellow-400">
+                        <button type="button" class="hover:text-orange-500">★</button>
+                        <button type="button" class="hover:text-orange-500">★</button>
+                        <button type="button" class="hover:text-orange-500">★</button>
+                        <button type="button" class="hover:text-orange-500">★</button>
+                        <button type="button" class="hover:text-orange-500">★</button>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block mb-2 text-sm text-white">Your Review</label>
+                    <textarea rows="5" placeholder="Share your experience..."
+                        class="w-full bg-neutral-900 border border-neutral-700 rounded-lg px-4 py-3 outline-none focus:border-orange-500 resize-none"></textarea>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-orange-500 text-black py-4 rounded-lg font-bold hover:bg-orange-600 transition duration-300">
+                    Submit Your Review
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+
+
+
+
+    <footer class="px-4 py-8 md:px-12 text-sm bg-black">
+
+
+        <div class="grid grid-cols-1 md:grid-cols-3 justify-between lg:grid-cols-3 gap-6">
+            <div>
+                <img src="images/logo-3.png" alt="Spice Route Kitchen" class="w-52 rounded-xl">
+                <p class="mt-2">Cooked with love, Served with pride.</p>
+                <div class="flex gap-4 mt-4 text-xl">
+                    <a href="https://instagram.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://youtube.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="https://facebook.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <nav class="grid grid-cols-2 gap-1 md:hidden" aria-label="Footer"><a href="index.html"
+                    class="hover:text-orange-500">Home</a><a href="about.html" class="hover:text-orange-500">About</a><a
+                    href="menu.html" class="hover:text-orange-500">Menu</a><a href="gallery.html"
+                    class="hover:text-orange-500">Gallery</a><a href="review.html" class="hover:text-orange-500"
+                    aria-current="page">Review</a><a href="contact.html" class="hover:text-orange-500">Contact</a></nav>
+
+            <div>
+                <p class="font-bold text-amber-600 text-xl mb-2">Contact Info</p>
+                <p><i class="fa-solid fa-location-dot text-red-500 mb-2" aria-hidden="true"></i> 14, Bapu Bazaar Road,
+                    C-Scheme,Jaipur,Rajasthan-302001
+                </p>
+                <p><i class="fa-solid fa-phone text-red-500 mb-2" aria-hidden="true"></i> +91 9829011234</p>
+                <p><i class="fa-solid fa-envelope text-red-500 mb-2" aria-hidden="true"></i> hello@spiceroutekitchen.in
+                </p>
+            </div>
+
+
+            <div>
+                <p class="font-bold text-xl text-amber-600">Working Hours</p>
+                <p><i class="fa-regular fa-clock text-amber-500" aria-hidden="true"></i> Tue - Sun: 12 pm - 10.30
+                    PM (Closed Mondays)</p>
+            </div>
+
+            <div
+                class="col-span-full border-t border-gray-700 mt-8 pt-6 flex flex-col md:flex-row justify-between gap-2">
+                <p>© 2026 Spice Route Kitchen. All Rights Reserved.</p>
+                <p>Privacy Policy | Terms & Conditions</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

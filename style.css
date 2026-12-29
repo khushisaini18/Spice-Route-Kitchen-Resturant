@@ -1,0 +1,117 @@
+:root {
+    color-scheme: dark;
+    --color-black: #210d12;
+    --color-white: #fff4e2;
+    --color-zinc-950: #2c1218;
+    --color-neutral-900: #33161d;
+    --color-neutral-800: #4a232b;
+    --color-neutral-700: #673540;
+    --color-gray-100: #2c1218;
+    --color-gray-950: #180a0d;
+    --color-gray-900: #2c1218;
+    --color-gray-700: #673540;
+    --color-gray-600: #d5bfae;
+    --color-gray-500: #bfa595;
+    --color-gray-400: #d9c3b0;
+    --color-gray-300: #ead9c6;
+    --color-orange-400: #ffc261;
+    --color-orange-500: #f4a62a;
+    --color-orange-600: #e0891a;
+    --color-orange-700: #c67510;
+    --color-amber-500: #f4a62a;
+    --color-amber-600: #f4a62a;
+    --color-red-500: #ef6a4c
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem
+}
+
+body {
+    background: #210d12;
+    color: #fff4e2;
+    font-family: Mukta, system-ui, sans-serif;
+    overflow-x: hidden
+}
+
+h1,
+h2 {
+    font-family: "Yatra One", Georgia, serif !important;
+    font-style: normal !important;
+    font-weight: 400 !important
+}
+
+img {
+    max-width: 100%
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #f4a62a;
+    outline-offset: 3px
+}
+
+.site-head {
+    border-bottom: 3px solid #f4a62a;
+    background: #000000
+}
+
+.drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100dvh;
+    width: min(19rem, 85vw);
+    z-index: 70;
+    background: #33161d;
+    border-left: 3px solid #f4a62a;
+    padding: 1rem;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: .25s;
+    overflow-y: auto
+}
+
+.drawer a {
+    display: flex;
+    gap: .9rem;
+    align-items: center;
+    padding: .85rem;
+    border-radius: .6rem;
+    font-size: 1.15rem
+}
+
+.drawer a:hover,
+.drawer a[aria-current] {
+    background: #f4a62a;
+    color: #210d12
+}
+
+.shade {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: #0009;
+    display: none
+}
+
+.open .drawer {
+    transform: none;
+    visibility: visible
+}
+
+.open .shade {
+    display: block
+}
+
+.photo-hero {
+    background: linear-gradient(#210d12bb, #210d12ee), var(--img) center/cover
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important
+    }
+}

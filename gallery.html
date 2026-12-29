@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Spice Route Kitchen</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="images/favicon.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&family=Yatra+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-black dark:bg-black dark:text-white">
+    <header class="site-head sticky top-0 z-50">
+        <nav class="flex justify-between items-center gap-3 p-3 md:px-8">
+            <a href="index.html" class="flex items-center gap-5 text-xl md:text-2xl text-orange-500"
+                style="font-family:'Yatra One',serif"><img src="images/main-logo-2.png" alt=""
+                    class="w-50 h-10 rounded-full object-cover"></a>
+            <div class="flex items-center gap-6">
+                <div class="hidden lg:flex gap-6"><a href="index.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Home</a><a href="about.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">About</a><a href="menu.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Menu</a><a href="gallery.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500" aria-current="page">Gallery</a><a
+                        href="review.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Review</a><a
+                        href="contact.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Contact</a>
+                </div>
+                <button id="menuBtn" type="button" class="text-2xl p-2 lg:hidden" aria-label="Open sidebar" aria-expanded="false"
+                    aria-controls="drawer"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </nav>
+    </header>
+    <div class="shade" data-close></div>
+    <aside id="drawer" class="drawer" aria-label="Sidebar"><button type="button" data-close
+            class="block ml-auto text-2xl p-2" aria-label="Close sidebar"><i class="fa-solid fa-xmark"></i></button>
+        <nav><a href="index.html" class=""><i class="fa-solid fa-house w-6" aria-hidden="true"></i>Home</a><a
+                href="about.html" class=""><i class="fa-solid fa-circle-info w-6" aria-hidden="true"></i>About</a><a
+                href="menu.html" class=""><i class="fa-solid fa-utensils w-6" aria-hidden="true"></i>Menu</a><a
+                href="gallery.html" class="" aria-current="page"><i class="fa-solid fa-images w-6"
+                    aria-hidden="true"></i>Gallery</a><a href="review.html" class=""><i class="fa-solid fa-star w-6"
+                    aria-hidden="true"></i>Review</a><a href="contact.html" class=""><i class="fa-solid fa-phone w-6"
+                    aria-hidden="true"></i>Contact</a></nav>
+    </aside>
+
+    <section class="photo-hero px-5 py-24 md:py-40" style="--img:url(images/hero.jpeg)">
+        <h1 class="text-4xl md:text-6xl">Where Every Meal Feels Like Home</h1>
+        <p class="mt-4 text-lg md:text-xl">Authentic North Indian &amp; Mughlai flavours, cooked with love since 2016
+        </p><a href="menu.html" class="inline-block mt-6 px-6 py-3 rounded-lg bg-orange-500 text-black font-bold">View
+            our menu</a>
+    </section>
+
+    <h2 class="mt-10 text-3xl font-bold text-center">Explore Our <span class="text-red-500">Galleries</span></h2>
+    <p class="mt-2 text-center">Take a look inside our recipes.</p>
+    <div
+        class="grid grid-cols-2 md:grid-cols-4 grid-flow-dense auto-rows-[10rem] md:auto-rows-[12rem] gap-3 my-8 px-3 md:px-8">
+        <img loading="lazy" src="images/dishes1.jpg" alt="dishes photo 1"
+            class="col-span-2 row-span-2 w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes2.jpg" alt="dishes photo 2" class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes3.jpg" alt="dishes photo 3" class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes4.jpg" alt="dishes photo 4" class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes5.jpg" alt="dishes photo 5" class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes6.jpg" alt="dishes photo 6"
+            class="col-span-2 w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes7.jpg" alt="dishes photo 7" class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes8.jpg" alt="dishes photo 8" class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes9.jpg" alt="dishes photo 9"
+            class="col-span-2 row-span-2 md:col-start-3 w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes10.jpg" alt="dishes photo 10"
+            class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes11.jpg" alt="dishes photo 11"
+            class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes12.jpg" alt="dishes photo 12"
+            class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes13.jpg" alt="dishes photo 13"
+            class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes14.jpg" alt="dishes photo 14"
+            class="col-span-2 w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes15.jpg" alt="dishes photo 15"
+            class="w-full h-full object-cover rounded-lg">
+        <img loading="lazy" src="images/dishes16.jpg" alt="dishes photo 16"
+            class="w-full h-full object-cover rounded-lg">
+    </div>
+
+
+
+    <footer class="px-4 py-8 md:px-12 text-sm bg-black">
+
+
+        <div class="grid grid-cols-1 md:grid-cols-3 justify-between lg:grid-cols-3 gap-6">
+            <div>
+                <img src="images/logo-3.png" alt="Spice Route Kitchen" class="w-52 rounded-xl">
+                <p class="mt-2">Cooked with love, Served with pride.</p>
+                <div class="flex gap-4 mt-4 text-xl">
+                    <a href="https://instagram.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://youtube.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="https://facebook.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <nav class="grid grid-cols-2 gap-1 md:hidden" aria-label="Footer"><a href="index.html"
+                    class="hover:text-orange-500">Home</a><a href="about.html" class="hover:text-orange-500">About</a><a
+                    href="menu.html" class="hover:text-orange-500">Menu</a><a href="gallery.html"
+                    class="hover:text-orange-500" aria-current="page">Gallery</a><a href="review.html"
+                    class="hover:text-orange-500">Review</a><a href="contact.html"
+                    class="hover:text-orange-500">Contact</a></nav>
+
+            <div>
+                <p class="font-bold text-amber-600 text-xl mb-2">Contact Info</p>
+                <p><i class="fa-solid fa-location-dot text-red-500 mb-2" aria-hidden="true"></i> 14, Bapu Bazaar Road,
+                    C-Scheme,Jaipur,Rajasthan-302001
+                </p>
+                <p><i class="fa-solid fa-phone text-red-500 mb-2" aria-hidden="true"></i> +91 9829011234</p>
+                <p><i class="fa-solid fa-envelope text-red-500 mb-2" aria-hidden="true"></i> hello@spiceroutekitchen.in
+                </p>
+            </div>
+
+
+            <div>
+                <p class="font-bold text-xl text-amber-600">Working Hours</p>
+                <p><i class="fa-regular fa-clock text-amber-500" aria-hidden="true"></i> Tue - Sun: 12 pm - 10.30
+                    PM (Closed Mondays)</p>
+            </div>
+
+            <div
+                class="col-span-full border-t border-gray-700 mt-8 pt-6 flex flex-col md:flex-row justify-between gap-2">
+                <p>© 2026 Spice Route Kitchen. All Rights Reserved.</p>
+                <p>Privacy Policy | Terms & Conditions</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

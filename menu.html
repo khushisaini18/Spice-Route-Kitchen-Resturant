@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Spice Route Kitchen</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="shortcut icon" href="images/favicon.jpg" type="image/jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&family=Yatra+One&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-black dark:bg-black dark:text-white">
+  <header class="site-head sticky top-0 z-50">
+    <nav class="flex justify-between items-center gap-3 p-3 md:px-8">
+      <a href="index.html" class="flex items-center gap-5 text-xl md:text-2xl text-orange-500"
+        style="font-family:'Yatra One',serif"><img src="images/main-logo-2.png" alt=""
+          class="w-50 h-10 rounded-full object-cover"></a>
+      <div class="flex items-center gap-6">
+        <div class="hidden lg:flex gap-6"><a href="index.html"
+            class="hover:text-orange-500 aria-[current]:text-orange-500">Home</a><a href="about.html"
+            class="hover:text-orange-500 aria-[current]:text-orange-500">About</a><a href="menu.html"
+            class="hover:text-orange-500 aria-[current]:text-orange-500" aria-current="page">Menu</a><a
+            href="gallery.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Gallery</a><a
+            href="review.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Review</a><a
+            href="contact.html" class="hover:text-orange-500 aria-[current]:text-orange-500">Contact</a></div>
+        <button id="menuBtn" type="button" class="text-2xl p-2 lg:hidden" aria-label="Open sidebar" aria-expanded="false"
+          aria-controls="drawer"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+  <div class="shade" data-close></div>
+  <aside id="drawer" class="drawer" aria-label="Sidebar"><button type="button" data-close
+      class="block ml-auto text-2xl p-2" aria-label="Close sidebar"><i class="fa-solid fa-xmark"></i></button>
+    <nav><a href="index.html" class=""><i class="fa-solid fa-house w-6" aria-hidden="true"></i>Home</a><a
+        href="about.html" class=""><i class="fa-solid fa-circle-info w-6" aria-hidden="true"></i>About</a><a
+        href="menu.html" class="" aria-current="page"><i class="fa-solid fa-utensils w-6"
+          aria-hidden="true"></i>Menu</a><a href="gallery.html" class=""><i class="fa-solid fa-images w-6"
+          aria-hidden="true"></i>Gallery</a><a href="review.html" class=""><i class="fa-solid fa-star w-6"
+          aria-hidden="true"></i>Review</a><a href="contact.html" class=""><i class="fa-solid fa-phone w-6"
+          aria-hidden="true"></i>Contact</a></nav>
+  </aside>
+
+  <section class="bg-black py-12 md:py-20 text-[#f4a62a]">
+    <div class="mx-auto grid max-w-[1180px] items-center gap-8 px-5 sm:px-8 md:grid-cols-2 md:gap-10">
+      <div class="text-center md:text-left">
+        <p class="flex items-center justify-center gap-2 text-xs font-bold uppercase md:justify-start"> The menu </p>
+        <h1 class="mt-3 text-4xl font-bold sm:text-5xl lg:text-7xl xl:text-8xl"> Something Delicious Awaits </h1>
+      </div>
+      <img loading="lazy" class="h-64 w-full rounded-[28px] object-cover sm:h-80 lg:h-[390px]" src="images/chiken.jpg"
+        alt="Butter chicken leg">
+    </div>
+  </section>
+
+  <!-- starter section started -->
+  <section class="bg-black text-[#f4a62a] px-4 py-10">
+    <div class="w-full max-w-md mx-auto px-4 py-10">
+      <h2 id="starters"
+        class="w-full text-center text-xl font-semibold border border-[#f4a62a] bg-[#f4a62a] text-black rounded-full px-5 py-2 shadow-md hover:bg-black hover:text-[#f4a62a]">
+        Starters</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/pasta.jpg" alt="pasta" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Pasta</p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Creamy pasta tossed with fresh herbs and vegetables.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹120</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/maggi.jpg" alt="maggi" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Maggi </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Hot masala Maggi with veggies and classic spices.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹80</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/noodles.jpg" alt="Noodles" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Noodles </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Stir-fried noodles with crunchy vegetables and tangy
+          sauces.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹100</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/honey-chilli.jpg" alt="Potato Chilli" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Potato Chilli </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Crispy potato fingers tossed in spicy chilli sauce.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹60</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/momos.jpg" alt="Momos" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Momos </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Soft steamed dumplings served with fiery red chutney.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹140</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/manchurian.jpg" alt="Manchurian" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Manchurian </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Golden vegetable balls coated in tangy Manchurian sauce.
+        </p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹120</p>
+      </div>
+    </div>
+  </section>
+  <!-- starter section completed  -->
+
+
+  <!-- mains course section started -->
+
+  <section class="bg-black text-[#f4a62a] px-4 py-10">
+    <div class="w-full max-w-md mx-auto px-4 py-10">
+      <h2 id="mains"
+        class="w-full text-center text-xl font-semibold border border-[#f4a62a] bg-[#f4a62a] text-black rounded-full px-5 py-2 shadow-md hover:bg-black hover:text-[#f4a62a]">
+        Main Course</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/paneer tikka.jpg" alt="Paneer Tikka" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Paneer Tikka</p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Chargrilled cottage cheese marinated in smoky spices</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹220</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/butterChicken.jpg" alt="Butter Chicken" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Butter Chicken </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Our signature tandoori chicken in rich tomato gravy.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹280</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/dalMakhani.jpg" alt="Dal Makhani" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Dal Makhani </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Slow-cooked black lentils in butter & cream</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹190</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/kadhaiChicken.jpg" alt="Kadhai Chicken" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Kadhai Chicken </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Juicy chicken cooked with capsicum, onions and spices.
+        </p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹320</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/paneer gravies.jpg" alt="Paneer gravies" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Paneer gravies</p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Soft paneer cubes simmered in rich, spiced gravy.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹220</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/chikenMasala.jpg" alt="Chicken Masala Plate" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Chicken Masala Plate </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Tender chicken in thick, flavourful masala gravy.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹380</p>
+      </div>
+    </div>
+  </section>
+  <!-- main course section completed. -->
+
+
+  <!-- breads section started -->
+
+  <section class="bg-black text-[#f4a62a] px-4 py-10">
+    <div class="w-full max-w-md mx-auto px-4 py-10">
+      <h2 id="breads"
+        class="w-full text-center text-xl font-semibold border border-[#f4a62a] bg-[#f4a62a] text-black rounded-full px-5 py-2 shadow-md hover:bg-black hover:text-[#f4a62a]">
+        Breads</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/tandooriRoti.jpg" alt="Tandoori Roti" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Tandoori Roti </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600"> Whole-wheat bread baked fresh in a clay oven.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹220</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/butterNaan.jpg" alt="Butter Naan" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Butter Naan </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Soft, fluffy naan brushed generously with butter.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹280</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/garlicNaan.jpg" alt="Garlic Naan" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Garlic Naan </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600"> Warm naan topped with garlic and fresh coriander.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹190</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/lachhaParatha.jpg" alt="Lachha Paratha" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Lachha Paratha</p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Crispy, flaky layered paratha cooked until golden.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹320</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/missiRoti.jpg" alt="Missi Roti" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Missi Roti </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Spiced gram flour and wheat flatbread.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹220</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/stuffedKulcha.jpg" alt="Stuffed Kulcha" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Stuffed Kulcha </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Soft bread filled with spiced potato or paneer.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹40</p>
+      </div>
+    </div>
+  </section>
+  <!-- breads section completed  -->
+
+  <!-- desserts section started. -->
+
+  <section class="bg-black text-[#f4a62a] px-4 py-10">
+    <div class="w-full max-w-md mx-auto px-4 py-10">
+      <h2 id="desserts"
+        class="w-full text-center text-xl font-semibold border border-[#f4a62a] bg-[#f4a62a] text-black rounded-full px-5 py-2 shadow-md hover:bg-black hover:text-[#f4a62a]">
+        Desserts</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/gulabJamun.jpg" alt="Gulab Jamun" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Gulab Jamun </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600"> Warm milk dumplings soaked in rose-cardamom syrup.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹220</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/brownie.jpg" alt="Chocolate Brownie" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Chocolate Brownie</p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Brownie: Rich, fudgy brownie served warm with chocolate
+          sauce.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹150</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/kulfi.jpg" alt="Kulfi" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Kulfi</p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600"> Dense, frozen milk dessert with pistachio and saffron.
+        </p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹180</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/kheer.jpg" alt="Kheer" />
+        <p class="w-full pt-4 text-center text-xl font-semibold"> Kheer</p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Creamy rice pudding flavoured with cardamom and almonds.
+        </p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹350</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/gajar.jpg" alt="Gajar Halwa" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Gajar Halwa </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Slow-cooked carrot pudding with ghee and nuts.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹440</p>
+      </div>
+      <div class="w-full max-w-75 bg-neutral-900 text-white rounded-3xl overflow-hidden hover:brightness-70 ">
+        <img loading="lazy" class="w-full h-60 object-cover" src="images/rasmalai.jpg" alt="Rasmalai" />
+        <p class="w-full pt-4 text-center text-xl font-semibold">Rasmalai </p>
+        <p class="px-4 py-2 text-center text-sm text-gray-600">Soft paneer discs in chilled saffron milk.</p>
+        <p class="w-full pb-4 text-center text-xl font-semibold">₹400</p>
+      </div>
+    </div>
+  </section>
+  <!-- desserts section completed. -->
+
+
+  <footer class="px-4 py-8 md:px-12 text-sm bg-black">
+
+
+    <div class="grid grid-cols-1 md:grid-cols-3 justify-between lg:grid-cols-3 gap-6">
+      <div>
+        <img src="images/logo-3.png" alt="Spice Route Kitchen" class="w-52 rounded-xl">
+        <p class="mt-2">Cooked with love, Served with pride.</p>
+        <div class="flex gap-4 mt-4 text-xl">
+          <a href="https://instagram.com" class="hover:text-amber-600 focus:text-amber-600"><i
+              class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com" class="hover:text-amber-600 focus:text-amber-600"><i
+              class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          <a href="https://facebook.com" class="hover:text-amber-600 focus:text-amber-600"><i
+              class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+          <a href="https://linkedin.com" class="hover:text-amber-600 focus:text-amber-600"><i
+              class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <nav class="grid grid-cols-2 gap-1 md:hidden" aria-label="Footer"><a href="index.html"
+          class="hover:text-orange-500">Home</a><a href="about.html" class="hover:text-orange-500">About</a><a
+          href="menu.html" class="hover:text-orange-500" aria-current="page">Menu</a><a href="gallery.html"
+          class="hover:text-orange-500">Gallery</a><a href="review.html" class="hover:text-orange-500">Review</a><a
+          href="contact.html" class="hover:text-orange-500">Contact</a></nav>
+
+      <div>
+        <p class="font-bold text-amber-600 text-xl mb-2">Contact Info</p>
+        <p><i class="fa-solid fa-location-dot text-red-500 mb-2" aria-hidden="true"></i> 14, Bapu Bazaar Road,
+          C-Scheme,Jaipur,Rajasthan-302001
+        </p>
+        <p><i class="fa-solid fa-phone text-red-500 mb-2" aria-hidden="true"></i> +91 9829011234</p>
+        <p><i class="fa-solid fa-envelope text-red-500 mb-2" aria-hidden="true"></i> hello@spiceroutekitchen.in
+        </p>
+      </div>
+
+
+      <div>
+        <p class="font-bold text-xl text-amber-600">Working Hours</p>
+        <p><i class="fa-regular fa-clock text-amber-500" aria-hidden="true"></i> Tue - Sun: 12 pm - 10.30
+          PM (Closed Mondays)</p>
+      </div>
+
+      <div class="col-span-full border-t border-gray-700 mt-8 pt-6 flex flex-col md:flex-row justify-between gap-2">
+        <p>© 2026 Spice Route Kitchen. All Rights Reserved.</p>
+        <p>Privacy Policy | Terms & Conditions</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

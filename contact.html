@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Spice Route Kitchen</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="images/favicon.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600;700&family=Yatra+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-black dark:bg-black dark:text-white">
+    <header class="site-head sticky top-0 z-50">
+        <nav class="flex justify-between items-center gap-3 p-3 md:px-8">
+            <a href="index.html" class="flex items-center gap-5 text-xl md:text-2xl text-orange-500"
+                style="font-family:'Yatra One',serif"><img src="images/main-logo-2.png" alt=""
+                    class="w-50 h-10 rounded-full object-cover"></a>
+            <div class="flex items-center gap-6">
+                <div class="hidden lg:flex gap-6"><a href="index.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Home</a><a href="about.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">About</a><a href="menu.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Menu</a><a href="gallery.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Gallery</a><a href="review.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500">Review</a><a href="contact.html"
+                        class="hover:text-orange-500 aria-[current]:text-orange-500" aria-current="page">Contact</a>
+                </div>
+                <button id="menuBtn" type="button" class="text-2xl p-2 lg:hidden" aria-label="Open sidebar" aria-expanded="false"
+                    aria-controls="drawer"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </nav>
+    </header>
+    <div class="shade" data-close></div>
+    <aside id="drawer" class="drawer" aria-label="Sidebar"><button type="button" data-close
+            class="block ml-auto text-2xl p-2" aria-label="Close sidebar"><i class="fa-solid fa-xmark"></i></button>
+        <nav><a href="index.html" class=""><i class="fa-solid fa-house w-6" aria-hidden="true"></i>Home</a><a
+                href="about.html" class=""><i class="fa-solid fa-circle-info w-6" aria-hidden="true"></i>About</a><a
+                href="menu.html" class=""><i class="fa-solid fa-utensils w-6" aria-hidden="true"></i>Menu</a><a
+                href="gallery.html" class=""><i class="fa-solid fa-images w-6" aria-hidden="true"></i>Gallery</a><a
+                href="review.html" class=""><i class="fa-solid fa-star w-6" aria-hidden="true"></i>Review</a><a
+                href="contact.html" class="" aria-current="page"><i class="fa-solid fa-phone w-6"
+                    aria-hidden="true"></i>Contact</a></nav>
+    </aside>
+
+
+
+    <!-- CONTACT SECTION -->
+
+    <section style="--img:url(images/dishes6.jpg)" class="photo-hero relative overflow-hidden py-16 md:py-24">
+
+        <!-- Background Glow -->
+
+        <div class="absolute top-0 left-0 w-96 h-96 bg-orange-600/10 blur-[120px] rounded-full"></div>
+
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-orange-500/10 blur-[120px] rounded-full"></div>
+
+
+        <div class="relative max-w-7xl mx-auto px-6 md:px-12">
+
+            <!-- HEADER -->
+
+            <div class="text-center mb-16">
+
+                <p class="text-orange-500 uppercase tracking-[5px] text-sm font-semibold mb-5">
+                    Get In Touch
+                </p>
+
+                <h1 class="text-5xl md:text-7xl font-serif italic font-bold mb-6 text-orange-500">
+                    Contact <span class="text-orange-500">Us.</span>
+                </h1>
+
+                <div class="w-24 h-1 bg-orange-500 mx-auto mb-6 rounded-full"></div>
+
+                <p class="text-gray-400 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+                    We'd love to hear from you! Whether you have a question,
+                    want to make a reservation, or simply want to say hello,
+                    we're always happy to connect.
+                </p>
+
+            </div>
+
+
+            <!-- MAIN CONTENT -->
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+
+                <!-- LEFT CONTACT FORM -->
+
+                <div
+                    class="bg-neutral-900 border border-white/10 rounded-3xl p-6 md:p-10 shadow-[0_0_35px_rgba(249,115,22,0.08)]">
+
+                    <div class="mb-8">
+
+                        <p class="text-orange-500 text-sm uppercase tracking-[3px] mb-3">
+                            Send A Message
+                        </p>
+
+                        <h2 class="text-3xl md:text-4xl font-serif font-bold text-orange-500">
+                            Let's Talk!
+                        </h2>
+
+                        <p class="text-gray-400 mt-3">
+                            Fill out the form below and we'll get back to you soon.
+                        </p>
+
+                    </div>
+
+
+                    <!-- FORM -->
+
+                    <form action="#" method="post" class="space-y-6">
+
+                        <!-- Name & Email -->
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                            <div>
+
+                                <label class="block text-white text-sm mb-2">
+                                    Your Name
+                                </label>
+
+                                <input type="text" placeholder="Enter your name" required
+                                    class="w-full bg-black border border-white/15 rounded-xl px-4 py-4 text-white placeholder-gray-500 outline-none focus:border-orange-500 transition duration-300">
+
+                            </div>
+
+
+                            <div>
+
+                                <label class="block text-white text-sm mb-2">
+                                    Email Address
+                                </label>
+
+                                <input type="email" placeholder="Enter your email" required
+                                    class="w-full bg-black border border-white/15 rounded-xl px-4 py-4 text-white placeholder-gray-500 outline-none focus:border-orange-500 transition duration-300">
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Phone & Option -->
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                            <div>
+
+                                <label class="block text-white text-sm mb-2">
+                                    Phone Number
+                                </label>
+
+                                <input type="tel" placeholder="Enter phone number"required
+                                    class="w-full bg-black border border-white/15 rounded-xl px-4 py-4 text-white placeholder-gray-500 outline-none focus:border-orange-500 transition duration-300">
+
+                            </div>
+
+
+                            <div>
+
+                                <label class="block text-white text-sm mb-2">
+                                    Options
+                                </label>
+
+                                <select
+                                    class="w-full bg-black border border-white/15 rounded-xl px-4 py-4 text-white outline-none focus:border-orange-500 transition duration-300">
+
+                                    <option value="">Select Option</option>
+                                    <option>Table Reservation</option>
+                                    <option>Food Enquiry</option>
+                                    <option>Feedback</option>
+                                    <option>Other</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Message -->
+
+                        <div>
+
+                            <label class="block text-white text-sm mb-2">
+                                Your Message
+                            </label>
+
+                            <textarea rows="5" placeholder="Write your message here..." required
+                                class="w-full bg-black border border-white/15 rounded-xl px-4 py-4 text-white placeholder-gray-500 outline-none focus:border-orange-500 transition duration-300 resize-none"></textarea>
+
+                        </div>
+
+
+                        <!-- Submit Button -->
+
+                        <button type="submit"
+                            class="w-full bg-orange-500 hover:bg-orange-500 text-black font-bold py-4 rounded-xl transition duration-300 hover:shadow-[0_0_25px_rgba(249,115,22,0.35)]">
+                            Send Message →
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+
+                <!-- RIGHT CONTACT INFORMATION -->
+
+                <div class="flex flex-col gap-7">
+
+
+                    <!-- CONTACT DETAILS -->
+
+                    <div class="bg-neutral-900 border border-white/10 rounded-3xl p-7 md:p-9">
+
+                        <p class="text-orange-500 text-sm uppercase tracking-[3px] mb-3">
+                            Contact Information
+                        </p>
+
+                        <h2 class="text-3xl font-serif font-bold mb-8 text-orange-500">
+                            We'd Love To Meet You
+                        </h2>
+
+
+                        <!-- Address -->
+
+                        <div class="flex gap-5 mb-8">
+
+                            <div
+                                class="w-14 h-14 shrink-0 flex items-center justify-center bg-orange-500/10 rounded-xl text-2xl">
+                                📍
+                            </div>
+
+                            <div>
+
+                                <h3 class="text-white text-lg font-semibold mb-2">
+                                    Our Location
+                                </h3>
+
+                                <p class="text-gray-400 leading-relaxed">
+                                    14,Bapu Bazar Road, C-Scheme, Jaipur, Rajasthan-302001
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Phone -->
+
+                        <div class="flex gap-5 mb-8">
+
+                            <div
+                                class="w-14 h-14 shrink-0 flex items-center justify-center bg-orange-500/10 rounded-xl text-2xl">
+                                📞
+                            </div>
+
+                            <div>
+
+                                <h3 class="text-white text-lg font-semibold mb-2">
+                                    Phone Number
+                                </h3>
+
+                                <p class="text-gray-400">
+                                    +91 98290 11234
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Email -->
+
+                        <div class="flex gap-5">
+
+                            <div
+                                class="w-14 h-14 shrink-0 flex items-center justify-center bg-orange-500/10 rounded-xl text-2xl">
+                                ✉️
+                            </div>
+
+                            <div>
+
+                                <h3 class="text-white text-lg font-semibold mb-2">
+                                    Email Address
+                                </h3>
+
+                                <p class="text-gray-400">
+                                    hello@spiceroutekitchen.com
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- OPENING HOURS -->
+
+                    <div class="bg-neutral-900 border border-white/10 rounded-3xl p-7 md:p-9">
+
+                        <div class="flex items-center gap-3 mb-7">
+
+                            <span class="text-2xl">🕒</span>
+
+                            <h2 class="text-2xl font-serif font-bold text-orange-500">
+                                Opening Hours
+                            </h2>
+
+                        </div>
+
+
+                        <div class="space-y-5">
+
+                            <div class="flex justify-between border-b border-white/10 pb-4">
+
+                                <p class="text-gray-400">Tuesday - Sunday</p>
+
+                                <p class="text-orange-500 font-semibold">
+                                    12 PM - 10:30 PM
+                                </p>
+
+                            </div>
+
+
+                            <div class="flex justify-between border-b border-white/10 pb-4">
+
+                                <p class="text-gray-400">Closed On Monday</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SOCIAL LINKS -->
+
+                    <div class="bg-neutral-900 border border-white/10 rounded-3xl p-7">
+
+                        <h3 class="text-orange-500 font-semibold mb-5">
+                            Follow Our Journey
+                        </h3>
+
+                        <div class="flex gap-4">
+
+                            <a href="https://www.instagram.com/" target="_self"
+                                class="w-12 h-12 flex items-center justify-center bg-orange-500/10 text-orange-500 rounded-xl hover:text-black transition duration-300 font-bold">
+                                <img class="w-10 h-10" src="images/IG.png" alt="">
+                            </a>
+
+                            <a href="https://www.facebook.com/" target="_self"
+                                class="w-12 h-12 flex items-center justify-center bg-orange-500/10 text-orange-500 rounded-xl  hover:text-black transition duration-300 font-bold">
+                                <img class="h-10 w-10" src="images/FB.png" alt="">
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- GOOGLE MAP -->
+
+            <div class="mt-20">
+
+                <div class="text-center mb-10">
+
+                    <p class="text-orange-500 text-sm uppercase tracking-[4px] mb-3">
+                        Find Us
+                    </p>
+
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-orange-500">
+                        Visit Our <span class="text-orange-500">Kitchen.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="border border-orange-500/30 rounded-3xl overflow-hidden p-2 bg-neutral-900">
+
+                    <iframe src="https://www.google.com/maps?q=Bapu+Bazaar,Jaipur,Rajasthan&output=embed" width="100%"
+                        height="400" style="border:0;" loading="lazy" allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade" class="rounded-2xl"
+                        title="Map showing Jaipur, Rajasthan"></iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="px-4 py-8 md:px-12 text-sm bg-black">
+
+
+        <div class="grid grid-cols-1 md:grid-cols-3 justify-between lg:grid-cols-3 gap-6">
+            <div>
+                <img src="images/logo-3.png" alt="Spice Route Kitchen" class="w-52 rounded-xl">
+                <p class="mt-2">Cooked with love, Served with pride.</p>
+                <div class="flex gap-4 mt-4 text-xl">
+                    <a href="https://instagram.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://youtube.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    <a href="https://facebook.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com" class="hover:text-amber-600 focus:text-amber-600"><i
+                            class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <nav class="grid grid-cols-2 gap-1 md:hidden" aria-label="Footer"><a href="index.html"
+                    class="hover:text-orange-500">Home</a><a href="about.html" class="hover:text-orange-500">About</a><a
+                    href="menu.html" class="hover:text-orange-500">Menu</a><a href="gallery.html"
+                    class="hover:text-orange-500">Gallery</a><a href="review.html"
+                    class="hover:text-orange-500">Review</a><a href="contact.html" class="hover:text-orange-500"
+                    aria-current="page">Contact</a></nav>
+
+            <div>
+                <p class="font-bold text-amber-600 text-xl mb-2">Contact Info</p>
+                <p><i class="fa-solid fa-location-dot text-red-500 mb-2" aria-hidden="true"></i> 14, Bapu Bazaar Road,
+                    C-Scheme,Jaipur,Rajasthan-302001
+                </p>
+                <p><i class="fa-solid fa-phone text-red-500 mb-2" aria-hidden="true"></i> +91 9829011234</p>
+                <p><i class="fa-solid fa-envelope text-red-500 mb-2" aria-hidden="true"></i> hello@spiceroutekitchen.in
+                </p>
+            </div>
+
+
+            <div>
+                <p class="font-bold text-xl text-amber-600">Working Hours</p>
+                <p><i class="fa-regular fa-clock text-amber-500" aria-hidden="true"></i> Tue - Sun: 12 pm - 10.30
+                    PM (Closed Mondays)</p>
+            </div>
+
+            <div
+                class="col-span-full border-t border-gray-700 mt-8 pt-6 flex flex-col md:flex-row justify-between gap-2">
+                <p>© 2026 Spice Route Kitchen. All Rights Reserved.</p>
+                <p>Privacy Policy | Terms & Conditions</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
